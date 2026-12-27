@@ -1,0 +1,9 @@
+# Code::Blocks / GCC outputs
+bin/
+obj/
+*.o
+*.exe
+*.gch
+*.depend
+*.layout
+*.save-failed
